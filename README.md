@@ -356,7 +356,7 @@ Paste this script just before the closing `</body>` tag. To use a separate `slid
 </script>
 ```
 
-The modulo operation wraps the index, so clicking next on the last slide returns to the first, and clicking previous on the first goes to the last. The dot buttons are generated from the slides, which means you can add or remove a slide without manually rebuilding the pagination.
+The module operation wraps the index, so clicking next on the last slide returns to the first, and clicking previous on the first goes to the last. The dot buttons are generated from the slides, which means you can add or remove a slide without manually rebuilding the pagination.
 
 ## Make the effect your own
 
