@@ -12,7 +12,6 @@ Animate the image and caption when the slide changes.
 Include previous/next controls, pagination dots, and a live counter.
 Support keyboard navigation and reduced-motion preferences.
 Adapt to smaller screens.
-
 1. Add the HTML
 
 Create a section for the slider. Each slide contains an image and a short caption. Replace the sample image paths with images from your own project.
