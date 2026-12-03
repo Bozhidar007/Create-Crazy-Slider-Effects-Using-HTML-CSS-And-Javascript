@@ -1,4 +1,5 @@
-# Create-Crazy-Slider-Effects-Using-HTML-CSS-And-Javascript
+# Create Crazy Slider Effects Using HTML, CSS, and JavaScript
+
 A slider is a great way to make a landing page feel more alive. With a few lines of JavaScript and some carefully chosen CSS, a row of images can become a smooth, interactive showcase instead of a static gallery.
 
 In this tutorial, we'll build a responsive image slider with animated transitions, previous and next buttons, clickable pagination, a slide counter, and keyboard support. It uses plain HTML, CSS, and JavaScript, so you can add it to an existing project without installing a library.
@@ -7,11 +8,12 @@ What we'll build
 
 The finished slider will:
 
-Show one slide at a time and wrap around at either end.
-Animate the image and caption when the slide changes.
-Include previous/next controls, pagination dots, and a live counter.
-Support keyboard navigation and reduced-motion preferences.
-Adapt to smaller screens.
+•	Show one slide at a time and wrap around at either end.
+•	Animate the image and caption when the slide changes.
+•	Include previous/next controls, pagination dots, and a live counter.
+•	Support keyboard navigation and reduced-motion preferences.
+•	Adapt to smaller screens.
+
 1. Add the HTML
 
 Create a section for the slider. Each slide contains an image and a short caption. Replace the sample image paths with images from your own project.
@@ -373,10 +375,12 @@ Keep the movement subtle enough that it supports the content instead of competin
 
 A few practical tips
 
-Use optimized images. Large photos can make the slider slow, especially on mobile. Resize them to the largest display size you need and use a modern format such as WebP or AVIF.
-Write useful alt text. Describe what matters in the image; use alt="" when an image is purely decorative.
-Keep captions short. A clear headline and one sentence are easier to scan while the image is moving.
-Test without a mouse. Tab to the slider and use the arrow keys to make sure it remains usable.
-Don't overdo autoplay. Motion that starts by itself can distract visitors. If you add autoplay, provide a pause control and stop it when the visitor interacts with the slider.
+•	Use optimized images. Large photos can make the slider slow, especially on mobile. Resize them to the largest display size you need and use a modern format such as WebP or AVIF.
+•	Write useful alt text. Describe what matters in the image; use alt="" when an image is purely decorative.
+•	Keep captions short. A clear headline and one sentence are easier to scan while the image is moving.
+•	Test without a mouse. Tab to the slider and use the arrow keys to make sure it remains usable.
+•	Don't overdo autoplay. Motion that starts by itself can distract visitors. If you add autoplay, provide a pause control and stop it when the visitor interacts with the slider.
 
 With the structure in place, you can reuse the same component for a portfolio, featured articles, products, or a full-screen visual intro. Change the images, captions, and colors to fit your project, then experiment with the motion until it feels just right.
+
+
