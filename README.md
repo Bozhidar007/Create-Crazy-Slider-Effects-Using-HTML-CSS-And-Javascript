@@ -1,5 +1,7 @@
 # Create Crazy Slider Effects Using HTML, CSS, and JavaScript
 
+## Upgrade 1.1
+We’ve updated our site with a brand-new favicon for a cleaner look in your browser tabs
 
 A slider is a great way to make a landing page feel more alive. With a few lines of JavaScript and some carefully chosen CSS, a row of images can become a smooth, interactive showcase instead of a static gallery.
 
@@ -391,5 +393,3 @@ Keep the movement subtle enough that it supports the content instead of competin
 - **Don't overdo autoplay.** Motion that starts by itself can distract visitors. If you add autoplay, provide a pause control and stop it when the visitor interacts with the slider.
 
 With the structure in place, you can reuse the same component for a portfolio, featured articles, products, or a full-screen visual intro. Change the images, captions, and colors to fit your project, then experiment with the motion until it feels just right.
-## Upgrade 1.1
-We’ve updated our site with a brand-new favicon for a cleaner look in your browser tabs
