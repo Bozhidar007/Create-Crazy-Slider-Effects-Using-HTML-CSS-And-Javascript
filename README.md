@@ -6,7 +6,7 @@ We’ve updated our site with a brand-new favicon for a cleaner look in your bro
 A slider is a great way to make a landing page feel more alive. With a few lines of JavaScript and some carefully chosen CSS, a row of images can become a smooth, interactive showcase instead of a static gallery.
 
 In this tutorial, we'll build a responsive image slider with animated transitions, previous and next buttons, clickable pagination, a slide counter, and keyboard support. It uses plain HTML, CSS, and JavaScript, so you can add it to an existing project without installing a library.
-
+Hope you enjoy it
 ## What we'll build
 
 The finished slider will:
